@@ -26,11 +26,11 @@ services:
       - key: OPENAI_MODEL
         value: "gpt-5.5"
       - key: PRICING_PROVIDER
-        value: "serpapi"
+        value: "none"
       - key: SERPAPI_API_KEY
         sync: false
       - key: ENABLE_SCRAPING
-        value: "1"
+        value: "0"
       - key: APP_PASSWORD
         sync: false
       - key: DATABASE_URL
